@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="600" height="320" fill="#efede7"/>
+  <!-- Project context page -->
+  <rect x="32" y="32" width="318" height="256" rx="12" fill="#fff" stroke="#cdc8bb"/>
+  <text x="54" y="66" font-size="16" font-weight="600" fill="#14171c">Project context</text>
+  <path d="M32 84h318" stroke="#e3e0d7"/>
+  <g font-size="12" font-weight="600" fill="#1f4fd1">
+    <text x="54" y="110">Current state</text>
+    <text x="54" y="172">Decisions, and why</text>
+    <text x="54" y="234">Next steps</text>
+  </g>
+  <g font-size="13" fill="#3b4049">
+    <text x="54" y="131">Import works. Retries still fail.</text>
+    <text x="54" y="193">Queue over cron: no missed runs.</text>
+    <text x="54" y="255">Add a retry limit, then test.</text>
+  </g>
+  <!-- MCP link -->
+  <g stroke="#1f4fd1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M362 146h64m-7-6 7 6-7 6"/>
+    <path d="M426 176h-64m7-6-7 6 7 6"/>
+  </g>
+  <g font-size="12" fill="#646a74" text-anchor="middle">
+    <text x="394" y="133">reads</text>
+    <text x="394" y="199">updates</text>
+  </g>
+  <!-- Agent -->
+  <rect x="438" y="106" width="130" height="110" rx="12" fill="#14171c"/>
+  <text x="503" y="150" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Coding agent</text>
+  <text x="503" y="174" font-size="12" fill="#b9bdc6" text-anchor="middle">over MCP</text>
+</svg>

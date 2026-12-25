@@ -72,4 +72,5 @@ core_stack:
   - "AWS / GCP"
   - "Event-driven architecture"
   - "Platform engineering"
+  - "MCP & AI agent tooling"
   - "CI/CD & observability"

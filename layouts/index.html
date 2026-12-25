@@ -29,7 +29,7 @@
                     </ul>
 
                     <div class="hero__actions">
-                        <a href="#contact" class="btn btn--primary">{{ .Site.Params.hero.ctaPrimary }}</a>
+                        <a href="#building" class="btn btn--primary">{{ .Site.Params.hero.ctaPrimary }}</a>
                         <a href="#works" class="btn btn--ghost">{{ .Site.Params.hero.ctaSecondary }}</a>
                     </div>
 
@@ -79,6 +79,51 @@
                 </div>
             </div>
         </section>
+
+        {{ with site.Data.building }}
+        <section class="building scroll-reveal" id="building" data-route="/building" aria-labelledby="building-heading">
+            <header class="section-header building__header">
+                <p class="eyebrow">{{ .eyebrow }}</p>
+                <h2 id="building-heading" class="section-title">{{ .title | safeHTML }}</h2>
+                <p class="section-lede">{{ .lede }}</p>
+            </header>
+
+            <div class="building__grid">
+                {{ range .products }}
+                <article class="product-card">
+                    <img src="{{ .image | relURL }}" alt="{{ .image_alt }}" class="product-card__img" width="600" height="320">
+                    <div class="product-card__copy">
+                        <div class="proj-card__meta">
+                            <span class="proj-card__tag">{{ .tag }}</span>
+                            <span class="proj-card__metric">{{ .status }}</span>
+                        </div>
+                        <h3 class="product-card__title">{{ .title }}</h3>
+                        <p class="product-card__desc">{{ .description }}</p>
+                        <ul class="about__list product-card__points">
+                            {{ range .points }}
+                            <li>{{ . }}</li>
+                            {{ end }}
+                        </ul>
+                        <div class="product-card__actions">
+                            <a href="{{ .link }}" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">{{ .link_text }}</a>
+                            {{ with .source }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="product-card__source">View source</a>{{ end }}
+                        </div>
+                    </div>
+                </article>
+                {{ end }}
+            </div>
+
+            {{ with .cta }}
+            <div class="building__cta">
+                <div>
+                    <h3 class="building__cta-title">{{ .title }}</h3>
+                    <p>{{ .text }}</p>
+                </div>
+                <a href="{{ printf "mailto:%s?subject=%s" site.Params.email (replace (urlquery .subject) "+" "%20") | safeURL }}" class="btn btn--primary btn--lg">{{ .button }}</a>
+            </div>
+            {{ end }}
+        </section>
+        {{ end }}
 
         <section class="about scroll-reveal" id="about" data-route="/about" aria-labelledby="about-heading">
             <header class="section-header section-header--compact">

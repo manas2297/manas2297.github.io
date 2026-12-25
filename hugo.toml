@@ -41,11 +41,11 @@ disableKinds = ['taxonomy', 'term']
     style = 'github' # light theme to match the site's light code blocks
 
 [params]
-  description = 'Professional portfolio for Manas Yadav: distributed systems, cloud infrastructure, and enterprise architecture case studies.'
+  description = 'Manas Yadav, Lead Engineer: distributed systems at scale, and developer tools like Stitch and DiskLens for people who work with AI coding agents.'
   email = 'devxlog@zohomail.in'
   headerRole = 'Lead Engineer'
   headerCtaLabel = 'Email me'
-  availabilityBadge = 'Open to lead, staff, and principal engineering roles'
+  availabilityBadge = 'Building AI developer tools · Open to staff & lead roles'
   menuButtonLabel = 'Menu'
   copyrightLine = '© 2026 Manas Yadav'
   author = 'Manas Yadav'
@@ -57,9 +57,9 @@ disableKinds = ['taxonomy', 'term']
     linkedin = 'https://www.linkedin.com/in/manas2297'
 
   [params.hero]
-    headline = 'Lead Engineer · Distributed systems & cloud platforms'
-    lede = 'I architect high-throughput distributed backends and event-driven systems that scale 10x–100x — transforming complex infrastructure into cost-efficient, high-reliability platforms that directly accelerate business growth.'
-    ctaPrimary = 'Get in touch'
+    headline = 'Lead Engineer · Distributed systems & AI developer tools'
+    lede = 'I build distributed backends that scale 10x–100x. Now I also build tools that give AI coding agents the context they need, so they can do the work without waiting on you.'
+    ctaPrimary = "See what I'm building"
     ctaSecondary = 'View case studies'
     portraitSrc = 'img/portrait.jpg'
     portraitAlt = 'Manas Yadav — Lead Engineer'
@@ -85,6 +85,12 @@ disableKinds = ['taxonomy', 'term']
   url = '/#welcome'
   weight = 10
   pre = 'fa-house'
+
+[[menu.main]]
+  name = 'Building'
+  url = '/#building'
+  weight = 15
+  pre = 'fa-hammer'
 
 [[menu.main]]
   name = 'About'
