@@ -54,6 +54,8 @@ All homepage content is templated out into YAML data files in `data/` and `hugo.
   - Add or update roles, company names, dates, descriptions, and the core stack list.
 - **About Section & Highlights:** [`data/about.yaml`](file:///Users/manas/Documents/portfolio/data/about.yaml)
   - Edit the summary paragraphs (markdown-supported) and "Where I add value" points.
+- **Building now (Stitch, DiskLens, call to action):** `data/building.yaml`
+  - Edit the headline, product cards, download links, and the feedback email subject.
 - **Featured / Open-Source Projects:** [`data/featured_projects.yaml`](file:///Users/manas/Documents/portfolio/data/featured_projects.yaml)
   - Add repository cards (like GoKafkaToolkit) with title, tags, description, and link.
 - **Hero & General Site Configuration:** [`hugo.toml`](file:///Users/manas/Documents/portfolio/hugo.toml)

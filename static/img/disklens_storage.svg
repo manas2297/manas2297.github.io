@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect width="600" height="320" fill="#efede7"/>
+  <rect x="32" y="32" width="536" height="256" rx="12" fill="#fff" stroke="#cdc8bb"/>
+  <text x="54" y="66" font-size="16" font-weight="600" fill="#14171c">What's on this disk</text>
+  <clipPath id="bar"><rect x="54" y="84" width="492" height="22" rx="6"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="54" y="84" width="492" height="22" fill="#e3e0d7"/>
+    <rect x="54" y="84" width="118" height="22" fill="#1f4fd1"/>
+    <rect x="174" y="84" width="84" height="22" fill="#6d8be4"/>
+    <rect x="260" y="84" width="70" height="22" fill="#b3c3f1"/>
+    <rect x="332" y="84" width="90" height="22" fill="#646a74"/>
+  </g>
+  <g font-size="14" fill="#14171c">
+    <text x="78" y="148">Local AI models</text>
+    <text x="78" y="190">Developer caches</text>
+    <text x="78" y="232">App data</text>
+  </g>
+  <circle cx="60" cy="143" r="5" fill="#1f4fd1"/>
+  <circle cx="60" cy="185" r="5" fill="#6d8be4"/>
+  <circle cx="60" cy="227" r="5" fill="#b3c3f1"/>
+  <path d="M54 166h492M54 208h492M54 250h492" stroke="#e3e0d7"/>
+  <g font-size="13" font-weight="600" text-anchor="end">
+    <text x="546" y="148" fill="#8a5a00">Check first</text>
+    <text x="546" y="190" fill="#176b3a">Safe to clear</text>
+    <text x="546" y="232" fill="#8a5a00">Check first</text>
+  </g>
+  <text x="54" y="273" font-size="12" fill="#646a74">DiskLens explains. You decide what to delete.</text>
+</svg>

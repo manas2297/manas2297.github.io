@@ -1,0 +1,37 @@
+eyebrow: "Building now"
+title: "AI can write the code. It's still waiting on you for <span class=\"text-accent\">context</span>."
+lede: "Agents stall when the goal, the decisions and the current state live in your head. I build tools that put that context where they can read it."
+
+products:
+  - title: "Stitch"
+    tag: "Open source · Desktop + MCP"
+    status: "Build from source"
+    description: "A shared workspace for you and your coding agent. Claude reads your focus, tasks and project notes over MCP, and updates them as it works, so you stop re-explaining the project every session."
+    points:
+      - "MCP server for your task board, notes and architecture diagrams"
+      - "Claude Code plugin that keeps a “Project context” page current"
+      - "Data stays in a local folder on your machine"
+    image: "img/stitch_context.svg"
+    image_alt: "Illustration: a Project context page in Stitch, read and updated by a coding agent over MCP"
+    link: "https://github.com/manas2297/stitch"
+    link_text: "Set up Stitch"
+
+  - title: "DiskLens"
+    tag: "DevGround Labs · macOS app"
+    status: "Free download"
+    description: "See what's filling your Mac, including local AI models and coding-assistant data, and what's safe to clear. DiskLens never deletes anything itself."
+    points:
+      - "Finds models from Ollama, LM Studio, Hugging Face and more"
+      - "Explains 40+ known locations in plain language"
+      - "Native Rust app; nothing is sent anywhere"
+    image: "img/disklens_storage.svg"
+    image_alt: "Illustration: DiskLens splitting a Mac's disk into labelled groups, each with a safe-to-clear status"
+    link: "https://github.com/devground-labs/disklens/releases/latest/download/DiskLens.dmg"
+    link_text: "Download for Mac"
+    source: "https://github.com/devground-labs/disklens"
+
+cta:
+  title: "Using coding agents every day?"
+  text: "Show me where they get stuck. 20 minutes, no pitch: your answers decide what I build next."
+  button: "Tell me where"
+  subject: "Where my coding agents get stuck"
